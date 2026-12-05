@@ -1,3 +1,4 @@
+Introducton of python and features
 # dynamic input()
 brand=input( )
 print(brand)
